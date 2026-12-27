@@ -1,11 +1,15 @@
-# language: pt
-@desafio
-Funcionalidade: Desafio playwright mais cucumber
-  Como aluno da academia QA Accenture
-  Quero escrever cenários em Gherkin, implementar os steps, organizar o codigo com Page Object, testar pela tela e pela API
-  Para explicar meu codigo
+# # language: pt
+# @desafio
+# Funcionalidade: Deposito no Banco QA
+#   Como aluno da academia QA Accenture
+#   Quero escrever cenários em Gherkin, implementar os steps e testar pela tela
 
-    Cenário: Deposito com sucesso pela tela
-        Dado que tenho cadastro na plataforma
-        Quando quando abro a pagina Banco QA e deposito o valor de 100
-        Então deve aparecer a mensagem "Saldo adicionado com sucesso"
+#   Contexto:
+#   Dado que acesso a plataforma
+
+#   Cenário: Deposito com sucesso pela tela
+#       Dado faço login com o meu usuário do arquivo .env
+#       Quando vejo a página inicial da plataforma
+#       E acesso a tela Banco QA
+#       E deposito o valor de 100
+#       Então vejo a mensagem "Saldo adicionado com sucesso"
