@@ -1,7 +1,8 @@
 import { When } from '../support/bdd.js';
 import { HomePage } from '../pages/HomePage.js';
 import { BancoQAPage } from '../pages/BancoQAPage.js';
- 
+import { expect } from '@playwright/test';
+
 When('acesso a tela Banco QA', async ({ page }) => {
   const homePage = new HomePage(page);
   await homePage.abrirJanelaBancoQA();
