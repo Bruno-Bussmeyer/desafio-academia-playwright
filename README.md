@@ -1,6 +1,7 @@
 # Academia de Automação: Playwright + Cucumber
  
 Testes automatizados da plataforma [Testa aí QA](https://projeto-front-automacao.vercel.app/).
+Acesso ao Swagger: (https://projeto-front-automacao.vercel.app/docs/).
  
 ## Como rodar
  
