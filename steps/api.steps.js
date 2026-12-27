@@ -30,6 +30,14 @@ When('faço login pela API', async ({ request, ctx }) => {
   ctx.corpo = await ctx.resposta.json();
   ctx.token = ctx.corpo.accessToken;
 });
+// Login pela API
+When('faço login pela API com o usuário do .env', async ({ request, ctx }) => {   
+  const usuariosApi = new UsuariosApi(request);
+  ctx.resposta = await usuariosApi.login(process.env.USUARIO_EMAIL, process.env.USUARIO_SENHA);   
+  ctx.corpo = await ctx.resposta.json();   
+  ctx.token = ctx.corpo.accessToken;
+});
+
 
 When('consulto a minha conta pela API', async ({ request, ctx }) => {
   const contaApi = new ContaApi(request);
