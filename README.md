@@ -13,3 +13,7 @@ Acesso ao Swagger: (https://projeto-front-automacao.vercel.app/docs/).
  
 Para ver o navegador abrindo: `npm run test:headed`
 Para rodar só uma tag: `npm test -- --grep "@login"`
+Para rodar os testes do desafio: `npm test -- --grep "@desafio"`
+ 
+## Candidato
+- Bruno Busmmeyer
