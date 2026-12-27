@@ -13,10 +13,10 @@ export class ContaApi {
     return await this.request.get('/api/banking/account');
   }
 
-  async depositar(token, payload){
-    return await this.request.post('/api/banking/deposits'),{
-      headers: {Authorization: 'Bearer ${token}'},
-      data:payload
-    }
+  async depositar(token, payload) {
+    return await this.request.post('/api/banking/deposits', {
+      headers: { Authorization: `Bearer ${token}` },
+      data: payload,
+    });
   }
 }
